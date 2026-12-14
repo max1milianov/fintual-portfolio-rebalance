@@ -1,0 +1,22 @@
+{
+  "name": "portfolio-rebalance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interview exercise: propose buys and sells that move a stock portfolio toward a target allocation.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "example": "tsx src/example.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.test.json",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  }
+}
